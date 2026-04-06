@@ -1,0 +1,16 @@
+{
+    "id": "e4659931-a1c1-4a0b-943d-da36df812432",
+    "version": "0.0.1",
+    "requiredApiVersion": "^1.44.0",
+    "iconFile": "icon.png",
+    "author": {
+        "name": "kartik",
+        "homepage": ".",
+        "support": "."
+    },
+    "name": "hello-world",
+    "nameSlug": "hello-world",
+    "classFile": "HelloWorldApp.ts",
+    "description": "test",
+    "implements": []
+}
